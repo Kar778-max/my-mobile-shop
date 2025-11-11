@@ -1,0 +1,34 @@
+.clicStory{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px
+    ;
+}
+.storysClic{
+    background-color: green;
+    width: 100px;
+    height: 40px;
+    border-radius: 50px;
+    color: white;
+    font-size: 30px;
+}
+.buyClic{
+    width: 100px;
+    height: 40px;
+    border-radius: 50px;
+    color: white;
+    font-size: 30px;
+    background-color: blue;
+}
+.storysClic:hover{
+    border-color: green;
+    background-color: white;
+    color: green;
+    cursor: pointer;
+}
+.buyClic:hover{
+    background-color: white;
+    border-color: blue;
+    color: blue;
+}
